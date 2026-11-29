@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Happiest Birthday Chhaya ❤️</title>
+  <meta name="description" content="A little birthday scrapbook for Chhaya — my Pokémon, my little pocket rocket 🚀" />
+  <meta property="og:title" content="Happiest Birthday Chhaya! ❤️" />
+  <meta property="og:description" content="To my Pokémon, my little pocket rocket! 🚀 Open your surprise 💌" />
+  <meta name="theme-color" content="#f9d7e3" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+
+  <!-- Floating background hearts & sparkles -->
+  <div id="floaties" aria-hidden="true"></div>
+
+  <!-- Music control -->
+  <button id="musicBtn" class="music-btn hidden" aria-label="Play or pause music">
+    <span class="music-icon">🎵</span><span class="music-label">Play</span>
+  </button>
+
+  <!-- ============ SECTION 1: LANDING ============ -->
+  <section id="landing" class="landing">
+    <div class="balloons" aria-hidden="true">
+      <span class="balloon b1"></span><span class="balloon b2"></span><span class="balloon b3"></span>
+      <span class="balloon b4"></span><span class="balloon b5"></span>
+    </div>
+
+    <div class="landing-inner">
+      <p class="tiny-tag">✨ a little surprise, just for you ✨</p>
+      <h1 class="hero-title">HAPPIEST BIRTHDAY<br /><span class="name">CHHAYA!</span> ❤️</h1>
+      <p class="hero-sub">To my Pokémon, my little pocket rocket! 🚀</p>
+
+      <div class="cake" aria-hidden="true">
+        <div class="candles">
+          <span class="candle"><i class="flame"></i></span>
+          <span class="candle"><i class="flame"></i></span>
+          <span class="candle"><i class="flame"></i></span>
+        </div>
+        <div class="tier tier-top"><span class="drip"></span></div>
+        <div class="tier tier-bottom"><span class="drip"></span><span class="sprinkles"></span></div>
+        <div class="plate"></div>
+      </div>
+
+      <button id="openBtn" class="btn-primary pulse">Open Your Surprise 💌</button>
+      <p class="hint">turn the sound on 🔊</p>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <main id="experience" class="experience hidden">
+
+    <!-- SECTION 2: MESSAGE -->
+    <section id="intro" class="section intro">
+      <div class="glass-card reveal">
+        <p class="eyebrow">A Little Message For You</p>
+        <h2 class="big-quote" id="typedQuote" data-text="One year of friendship, countless memories, and a million reasons to smile."></h2>
+        <div class="intro-text">
+          <p class="reveal">Yeh website ek chhota sa scrapbook hai — humari memories, humari gediyan, humare inside jokes aur woh saari feelings jo shayad roz bol nahi paata. 💗</p>
+          <p class="reveal">Har section mein thoda sa humara ek saal chhupa hai. Aaram se scroll karna, har card pe tap karna, aur last tak zaroor jaana. 🎁</p>
+          <p class="reveal">All of this is dedicated to you, birthday girl. ✨</p>
+        </div>
+        <div class="scroll-cue">scroll down ↓</div>
+      </div>
+    </section>
+
+    <!-- PHOTOS -->
+    <section id="photos" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Little Snapshots 📸</p>
+        <h2 class="section-title">Our Favourite Faces</h2>
+        <p class="section-sub">tap any photo to see it bigger</p>
+      </div>
+      <div class="polaroid-grid" id="polaroidGrid"></div>
+    </section>
+
+    <!-- SECTION 3: MEMORY LANE -->
+    <section id="memories" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our Memory Lane 🛣️</p>
+        <h2 class="section-title">One Year, Rewound</h2>
+        <p class="section-sub">from Tug of War to winning HackCelestial together</p>
+      </div>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <!-- SECTION 4: INSIDE JOKES -->
+    <section id="jokes" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our Inside Jokes 😂</p>
+        <h2 class="section-title">Only We'll Get These</h2>
+        <p class="section-sub">tap a card to flip it</p>
+      </div>
+      <div class="jokes-grid" id="jokesGrid"></div>
+    </section>
+
+    <!-- SECTION 5: LETTER -->
+    <section id="letter" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">The Birthday Letter 💌</p>
+        <h2 class="section-title">Something I Wrote For You</h2>
+      </div>
+
+      <div class="envelope-wrap reveal" id="envelopeWrap">
+        <button class="envelope" id="envelope" aria-label="Open the letter">
+          <span class="env-flap"></span>
+          <span class="env-body"></span>
+          <span class="env-seal">❤️</span>
+        </button>
+        <p class="hint dark">tap the envelope to open it</p>
+      </div>
+
+      <article class="letter-paper collapsed" id="letterPaper" aria-live="polite">
+        <div class="letter-content">
+<p class="l-title"><strong>HAPPIEST BIRTHDAYYYYY CHHAYAAAA! ❤️🎂</strong></p>
+
+<p>To my Pokémon, my little pocket rocket! 🚀💗</p>
+
+<p>Sabse pehle toh HAPPY BIRTHDAY YAARRRR! ❤️</p>
+
+<p>Pata hai, December mein humari friendship ko poora ek saal hone wala hai. Aur kitna funny hai na, hum log Lakshya ke time pe mile the aur dekho, ek baar phir Lakshya aa chuka hai. Ek saal kaise nikal gaya pata hi nahi chala!</p>
+
+<p>But honestly, iss ek saal mein agar kisi cheez ke liye main khud ko sabse zyada lucky maanta hoon, toh woh hai ki mujhe tere jaisi dost mili.</p>
+
+<p>Tune mujhe friendship ka actual meaning samjhaya hai. Maine tujhse bahut saari cheezein seekhi hain. Kaise kisi dost ko treat karna chahiye, kaise different situations handle karni chahiye, kaise life ko enjoy karna chahiye aur sabse important, har situation mein khush kaise rehna chahiye.</p>
+
+<p>Tujhse maine seekha hai ki chhoti-chhoti cheezon mein happiness kaise find kar sakte hain, har moment mein kaise has sakte hain aur apne aas-paas ke logon ko bhi kaise hasa sakte hain.</p>
+
+<p>Aur ek bahut important cheez jo maine tujhse seekhi, woh hai friendship nibhana. Ki friendship sirf ek insaan ki responsibility nahi hoti, woh dono sides se hoti hai. Dono logon ka effort, care aur ek doosre ke liye present rehna zaroori hota hai. And I'm genuinely happy ki humari friendship aisi hai.</p>
+
+<p class="l-head"><strong>Chal ab thodi memories rewind karte hain! 😂❤️</strong></p>
+
+<p>Yaad hai hum log pehli baar kaise mile the? Lakshya mein Tug of War ke time pe. Exactly kab hum dost bane, woh toh mujhe bhi yaad nahi hai, but haan, uss din se humari baatein shuru ho gayi thi aur dheere-dheere hum achhe dost ban gaye.</p>
+
+<p>Lakshya mein bhale hi hum haar gaye the, lekin agar mujhse pooche toh maine wahan se kuch zyada hi achha jeet liya tha. Ek aisi friendship jo mere poore saal ko itna memorable bana gayi.</p>
+
+<p>Aur yaad hai Lakshya ke baad humari first Snacking? Tu apna veg lekar baithi thi. 😂 Yaad hai kya? Mujhe toh ekdum yaad hai! Uss din hum log second number pe aaye the. Trophy toh nahi mili, lekin usse kahin zyada achhi cheez mil gayi thi.</p>
+
+<p>Phir shuru hui humari gediyan!</p>
+
+<p>Humari first Parsikal wali gedii, jisme tu, main aur Sakshi gaye the. Woh long trip, baarish mein bheegna, poore highway pe ghoomna. BHAI KYA DIN THA WOH! 😂</p>
+
+<p>Woh tum log ki bhi first gedii thi aur mere liye bhi ek bahut achhi memory hai. Bahut maza aaya tha uss din.</p>
+
+<p>Phir dheere-dheere ye sab humari routine ban gayi. Kabhi pool khelne jaana, kabhi garden mein baithna, kabhi carrom khelna, kabhi shopping karne nikal jaana aur kabhi bina kisi reason ke bas ghoomne nikal jaana.</p>
+
+<p>Kabhi ice cream, kabhi paani puri aur kabhi bas baithkar random baatein karna.</p>
+
+<p>Aur haan, humari Chopla wali Paani Puri! 😂</p>
+
+<p>Bhai, woh toh apna fixed point hai. Kitne bhi din ho jaayein, wahan jaana toh banta hi hai. Bahut din ho gaye hain khaaye hue, ab wapas chalte hain kabhi!</p>
+
+<p>Phir humara Carrom wala chapter. Starting mein bas khelte the aur ab madam dheere-dheere champion ban gayi hain. 😂</p>
+
+<p>Ab toh proper player ho gayi hai tu. Jis hisaab se practice chal rahi hai, lagta hai next Lakshya mein Girls ki taraf se trophy bhi tum log hi lekar aaoge!</p>
+
+<p class="l-head"><strong>Aur humari night wali gediyan toh alag hi level thi!</strong></p>
+
+<p>Yaad hai jab tujhe ghar se nikalna hota tha toh Drone banane ya Drone udaane ke naam pe nikalti thi? 😂</p>
+
+<p>Aur phir humare saath aakar poora time gediyan maarti thi. Drone toh hum udaate nahi the, lekin baaki sab kuch zaroor karte the. Raat mein ghoomna, idhar-udhar jaana aur phir Dosa khaane baith jaana.</p>
+
+<p>Waise Drone ke naam pe kitni memories bana li humne!</p>
+
+<p>Yaad hai ek baar raat mein Drone udaane gaye the aur wahan garden mein Ayaan aur Kapil mil gaye the? Aur uske next day jab hum phir raat mein garden gaye toh garden band ho gaya tha aur humein jump maarke bahar nikalna pada tha.</p>
+
+<p>WHAT A CRAZY MEMORY! 😂</p>
+
+<p>Aaj sochta hoon toh hasi aati hai ki hum log kya-kya karte the.</p>
+
+<p>Aur mere mobile ka first photo bhi tum log ke saath hi hai. Ye chhoti si baat hai, lekin mere liye kitni special hai, shayad tujhe andaaza bhi nahi hoga.</p>
+
+<p>Phir yaad hai jab hum first time tere ghar aaye the? Tune watermelon kaat ke diya tha aur teri mummy ne jo crazy-crazy baatein ki thi, bhai maza hi aa gaya tha! 😂</p>
+
+<p>Starting mein toh tu kitni door-door baithti thi. Kapil ke aage-peeche, Shreya log ke saath. Aur phir dheere-dheere humara jo group aur bonding shift hua hai na, wahan se toh alag hi kahani shuru ho gayi.</p>
+
+<p>Aur woh Blogging wala din! Jab main apni cap pehenkar aaya tha aur maine tujhe Assalamualaikum bola tha. Tune mera muh dekhkar bola tha, "Haan Walaikum Assalam, ab cap pehen le." 😂😂</p>
+
+<p>BHAI KYA CRAZY THA WOH DIN!</p>
+
+<p>Aur humara Hide and Seek wala din bhi kaise bhool sakta hoon? Tu kya gazab chhupi thi uss din! 😂</p>
+
+<p class="l-head"><strong>Lekin asli maza toh uske baad shuru hua.</strong></p>
+
+<p>Yaad hai humara Saturday? Uss Saturday ke baad se humari friendship ka jo graph upar gaya na, woh phir kabhi neeche aaya hi nahi!</p>
+
+<p>Ekdam UP, UP, UP aur bas UP! 📈😂</p>
+
+<p>Wahin se humari itni saari memories banne lagi.</p>
+
+<p>Saath mein hotel jaana, baithkar khaana, Kapil Suti ka jhagda dekhna. Phir tum log bhi gaye the Foodway. Wahan ekdum corner mein baithkar tu apna veg kha rahi thi. 😂</p>
+
+<p>Phir humara first Benne Dosa!</p>
+
+<p>Waise ek baat aaj bhi bolunga, woh bahut mehenga tha bhai! 150 rupaye ka dosa! Hum log usse sasta aur achha kha sakte the. Aaj tak uss dose ka hisaab mere dimaag mein chal raha hai. 😂</p>
+
+<p>Lekin theek hai, tujhe khaana tha toh compromise kar sakte hain. Aakhir Dosa hi toh tha!</p>
+
+<p>Aur phir aata hai humara <strong>1st July wala Parsikal trip!</strong></p>
+
+<p>Mujhe date isliye bhi yaad hai kyunki 30 June ko maine confess kiya tha aur next day, yaani 1st July ko hum log ghoomne gaye the.</p>
+
+<p>Baarish mein bheegna, chai, pakode, bhajiya aur phir ghoomna. Kya hi din tha!</p>
+
+<p>Phir 3 July ko dobara Sana aur Shravni ke saath gaye the. Uss din bhi wahi chai-vai, bhajiya-vajiya aur apni masti.</p>
+
+<p>Ek ke baad ek itni saari memories ban rahi thi ki pata hi nahi chal raha tha ki hum kitna enjoy kar rahe hain.</p>
+
+<p>Phir shayad 22 ya 23 July ke aas-paas Waffle khaane gaye the. Pehle sabke saath aur phir next day sirf hum chaar log. Woh bhi kitna mazedaar tha!</p>
+
+<p>Aur phir mili woh aunty jo tere ghar ke corner pe Vada Pav bechti hain. Bhai, woh bhi humari favourite ban gayi! 😂</p>
+
+<p>Dekh, humari friendship mein kitne saare chhote-chhote characters aur kitni saari jagah jud gayi hain!</p>
+
+<p>Aur haan, ek baat aur! HackCelestial! Humara saath mein hackathon karna aur phir jeetna! 🏆</p>
+
+<p>Wahan ek cheez mujhe aur achhe se samajh aayi ki tere andar kitni badi strength hai.</p>
+
+<p>Tu hamesha bolti rehti hai na ki "Main kya ukhaad loongi, mere paas hai hi kya?"</p>
+
+<p>ARE BROOOOO! Tere paas teri bolne ki ability hai! 😂</p>
+
+<p>Tu jis confidence se bol sakti hai na, saamne wale ko chup kara sakti hai. Aur kya chahiye? Hum log toh waise bhi tere saamne kitna bol paate hain? 😂</p>
+
+<p>But jokes apart, kabhi apni abilities ko underestimate mat karna. Tere andar bahut kuch hai aur mujhe umeed hai ki ek din tu khud bhi un saari qualities ko pehchanegi jo tujhe itna special banati hain.</p>
+
+<p class="l-head"><strong>Ab thodi serious baat kar lete hain. ❤️</strong></p>
+
+<p>Chhaya, sach bataun toh tere jaisa person mujhe apni life mein pehle kabhi nahi mila. Aur pata nahi aage milega bhi ya nahi.</p>
+
+<p>Tu un logon mein se hai jinke saath kuch bhi plan karo, woh apne aap ek memory ban jaata hai.</p>
+
+<p>Kabhi koi badi jagah jaana zaroori nahi hota, kabhi koi expensive plan zaroori nahi hota. Bas tu saath ho, apne log saath hon aur thoda sa time ho, toh woh din apne aap special ban jaata hai.</p>
+
+<p>Mujhe tere saath bitaaye hue woh saare chhote-chhote moments bahut pyaare lagte hain. Chahe woh bina kisi kaam ke ghoomna ho, random baatein karna ho, ek doosre ki khinchai karna ho, hasna ho ya bas saath baithna ho.</p>
+
+<p>Aur sabse achhi baat ye hai ki tere saath mujhe kabhi aisa nahi lagta ki har baar kuch naya ya special karna zaroori hai. Sometimes, just being there is enough.</p>
+
+<p>Main genuinely bahut lucky feel karta hoon ki mujhe tere jaisi dost mili.</p>
+
+<p>Aur agar kabhi tujhe lage ki tu kuch nahi kar sakti, tere andar kuch khaas nahi hai ya tu kisi cheez mein achhi nahi hai, toh ek baar un saari cheezon ko yaad karna jo tune ki hain aur un logon ko bhi jo tujhe itna pasand karte hain.</p>
+
+<p>Tu jaisi hai, waisi hi bahut achhi hai. Khud ko kabhi kisi se kam mat samajhna.</p>
+
+<p>Life mein aage bahut kuch karna hai tujhe. Bahut aage jaana hai, bahut saari cheezein achieve karni hain aur bahut saari nayi memories banani hain.</p>
+
+<p>Aur haan, humari ye saari purani memories toh abhi trailer hain. Abhi toh bahut kuch baaki hai!</p>
+
+<p>Abhi aur kitni gediyan maarni hain, kitni baar pool khelna hai, kitni baar carrom mein haraana hai (ya ab toh tujhse haarna padega 😂), kitni baar paani puri khaani hai, kitni baar bina kisi plan ke nikal jaana hai aur kitni saari nayi jagah explore karni hain.</p>
+
+<p>Bas ek cheez hai, aise hi rehna. Apni hasi, apna craziness, apna confidence aur apni ye chhoti si pocket rocket wali personality kabhi mat badalna.</p>
+
+<p>Aur haan, logon ko jealousy hoti hai humari friendship se toh hone de bhai. 😂 Tu woh sambhaal lena, main idhar se manage kar lunga!</p>
+
+<p class="l-head"><strong>And lastly, I want you to know one thing. ❤️</strong></p>
+
+<p>Kuch bhi ho, kabhi bhi kuch lage, kabhi khush ho, kabhi pareshaan ho, kabhi kisi se baat karni ho ya bas bina kisi reason ke bahar ghoomne nikalna ho, I'M HERE.</p>
+
+<p>Kabhi bhi call kar sakti hai. Koi timing nahi, koi formality nahi.</p>
+
+<p>I hope this new year of your life brings you everything you've been wishing for. Dher saari happiness, success, pyaar, achhe moments aur bahut saari aisi memories jinhe tu zindagi bhar yaad rakhe.</p>
+
+<p>Khoob hasna, khoob enjoy karna, apne saare dreams poore karna aur hamesha khush rehna.</p>
+
+<p>Thank you for being such a wonderful friend. Thank you for all the memories, all the laughs, all the crazy plans and all the little moments that made this year so special.</p>
+
+<p>And thank you for being YOU!</p>
+
+<p class="l-head"><strong>Once again, HAPPIEST BIRTHDAY TO YOU, CHHAYA! ❤️🎂</strong></p>
+
+<p>My Pokémon, my little pocket rocket, stay crazy, stay happy and keep shining!</p>
+
+<p>Bahut saara pyaar aur dher saari shubhkaamnayein!</p>
+
+<p class="l-head"><strong>Here's to one year of friendship and countless more memories waiting to be made! 🥹❤️</strong></p>
+
+<p>Take care, birthday girl!</p>
+
+<p>And yes, ab birthday treat toh banti hai bhai! 😂</p>
+
+<p class="l-title"><strong>HAPPY BIRTHDAYYYYY! ❤️</strong></p>
+        </div>
+        <div class="letter-fade"></div>
+        <button id="readMoreBtn" class="btn-soft">Read the Full Letter 💌</button>
+      </article>
+    </section>
+
+    <!-- SECTION 6: WORDS -->
+    <section id="words" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">A Few Words To Remember ✨</p>
+        <h2 class="section-title">Keep These Close</h2>
+      </div>
+      <div class="words-list">
+        <blockquote class="word-card reveal"><span class="wq">“</span>Tu jaisi hai, waisi hi bahut achhi hai.</blockquote>
+        <blockquote class="word-card reveal"><span class="wq">“</span>Never underestimate yourself.</blockquote>
+        <blockquote class="word-card reveal"><span class="wq">“</span>Keep smiling, keep shining and never stop being the little pocket rocket you are.</blockquote>
+        <blockquote class="word-card reveal"><span class="wq">“</span>Some friendships become memories. Some friendships become a part of your life.</blockquote>
+      </div>
+    </section>
+
+    <!-- SECTION 7: FINALE -->
+    <section id="finale" class="section finale">
+      <div class="finale-inner reveal">
+        <div class="cake big" aria-hidden="true">
+          <div class="candles">
+            <span class="candle"><i class="flame"></i></span>
+            <span class="candle"><i class="flame"></i></span>
+            <span class="candle"><i class="flame"></i></span>
+          </div>
+          <div class="tier tier-top"><span class="drip"></span></div>
+          <div class="tier tier-bottom"><span class="drip"></span><span class="sprinkles"></span></div>
+          <div class="plate"></div>
+        </div>
+        <p class="finale-quote">Here's to one year of friendship and countless more memories waiting to be made! ❤️</p>
+        <h2 class="finale-title">HAPPY BIRTHDAY<br /><span class="name">CHHAYA!</span></h2>
+        <button id="confettiBtn" class="btn-soft">More Confetti 🎉</button>
+        <button id="replayBtn" class="btn-primary">Replay Our Memories ❤️</button>
+        <p class="signoff">made with lots of love, just for you 💗</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button class="lb-close" aria-label="Close">✕</button>
+    <button class="lb-nav lb-prev" aria-label="Previous">‹</button>
+    <img id="lbImg" alt="Photo of Chhaya" />
+    <button class="lb-nav lb-next" aria-label="Next">›</button>
+  </div>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
